@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Program - Bank Sampah Digital</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <i class="fas fa-recycle"></i>
+          <span>Bank Sampah<span class="logo-highlight">Digital</span></span>
+        </a>
+
+        <div class="menu-toggle" id="menuToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="program.html" class="nav-link active">Program</a></li>
+          <li><a href="tentang.html" class="nav-link">Tentang Kami</a></li>
+          <li><a href="#setor-sampah" class="btn-nav">Setor Sampah</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Program -->
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-title">Program <span class="highlight">Bank Sampah</span></h1>
+        <p class="page-subtitle">
+          Temukan program yang sesuai dengan kebutuhan Anda dan mulailah berkontribusi untuk lingkungan yang lebih baik.
+        </p>
+      </div>
+    </section>
+
+    <!-- Program Section -->
+    <section class="programs-section">
+      <div class="container">
+        <div class="programs-grid">
+          <!-- Program 1 -->
+          <div class="program-card">
+            <div class="program-icon">
+              <i class="fas fa-home"></i>
+            </div>
+            <h3 class="program-title">Bank Sampah Rumah Tangga</h3>
+            <p class="program-description">
+              Program khusus untuk rumah tangga dengan sistem penjemputan rutin setiap minggu. Dapatkan poin untuk
+              setiap setoran.
+            </p>
+            <button class="btn-detail" data-program="1">Detail Program</button>
+          </div>
+
+          <!-- Program 2 -->
+          <div class="program-card">
+            <div class="program-icon">
+              <i class="fas fa-school"></i>
+            </div>
+            <h3 class="program-title">Bank Sampah Sekolah</h3>
+            <p class="program-description">
+              Edukasi dan praktik pengelolaan sampah untuk siswa. Sekolah dapat menukar sampah dengan alat pendidikan.
+            </p>
+            <button class="btn-detail" data-program="2">Detail Program</button>
+          </div>
+
+          <!-- Program 3 -->
+          <div class="program-card">
+            <div class="program-icon">
+              <i class="fas fa-building"></i>
+            </div>
+            <h3 class="program-title">Bank Sampah Perkantoran</h3>
+            <p class="program-description">
+              Program untuk kantor dan perusahaan dengan sistem setor massal. Dapatkan sertifikat penghijauan
+              perusahaan.
+            </p>
+            <button class="btn-detail" data-program="3">Detail Program</button>
+          </div>
+
+          <!-- Program 4 -->
+          <div class="program-card">
+            <div class="program-icon">
+              <i class="fas fa-hand-holding-usd"></i>
+            </div>
+            <h3 class="program-title">Sampah Jadi Tabungan</h3>
+            <p class="program-description">
+              Setor sampah dapat ditabung dan dicairkan kapan saja. Bisa juga ditukar dengan sembako atau pulsa.
+            </p>
+            <button class="btn-detail" data-program="4">Detail Program</button>
+          </div>
+
+          <!-- Program 5 -->
+          <div class="program-card">
+            <div class="program-icon">
+              <i class="fas fa-seedling"></i>
+            </div>
+            <h3 class="program-title">Program Hijau Bersama</h3>
+            <p class="program-description">
+              Setiap 10kg sampah yang disetor, kami akan menanam 1 pohon atas nama Anda di area reboisasi kota.
+            </p>
+            <button class="btn-detail" data-program="5">Detail Program</button>
+          </div>
+
+          <!-- Program 6 -->
+          <div class="program-card">
+            <div class="program-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <h3 class="program-title">Kompetisi Lingkungan</h3>
+            <p class="program-description">
+              Kompetisi bulanan dengan hadiah menarik untuk penyetor sampah teraktif dan komunitas terbaik.
+            </p>
+            <button class="btn-detail" data-program="6">Detail Program</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Setor Sampah Section -->
+    <section class="setor-section" id="setor-sampah">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Formulir <span class="highlight">Setor Sampah</span></h2>
+          <p class="section-subtitle">
+            Isi formulir berikut untuk mengajukan setor sampah. Tim kami akan menghubungi Anda untuk konfirmasi.
+          </p>
+        </div>
+
+        <div class="form-container">
+          <form id="setorForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nama"><i class="fas fa-user"></i> Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required />
+                <div class="error-message" id="namaError"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="telepon"><i class="fas fa-phone"></i> Nomor HP</label>
+                <input type="tel" id="telepon" name="telepon" placeholder="Contoh: 08123456789" required />
+                <div class="error-message" id="teleponError"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email"><i class="fas fa-envelope"></i> Email</label>
+              <input type="email" id="email" name="email" placeholder="Contoh: nama@email.com" required />
+              <div class="error-message" id="emailError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="alamat"><i class="fas fa-map-marker-alt"></i> Alamat Lengkap</label>
+              <textarea
+                id="alamat"
+                name="alamat"
+                rows="3"
+                placeholder="Masukkan alamat lengkap untuk penjemputan"
+                required
+              ></textarea>
+              <div class="error-message" id="alamatError"></div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="jenisSampah"><i class="fas fa-trash"></i> Jenis Sampah</label>
+                <select id="jenisSampah" name="jenisSampah" required>
+                  <option value="">Pilih Jenis Sampah</option>
+                  <option value="plastik">Plastik</option>
+                  <option value="kertas">Kertas</option>
+                  <option value="kaca">Kaca/Botol</option>
+                  <option value="logam">Logam/Kaleng</option>
+                  <option value="elektronik">Sampah Elektronik</option>
+                  <option value="lainnya">Lainnya</option>
+                </select>
+                <div class="error-message" id="jenisSampahError"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="berat"><i class="fas fa-weight"></i> Perkiraan Berat Sampah (kg)</label>
+                <input type="number" id="berat" name="berat" min="1" max="1000" placeholder="Contoh: 5" required />
+                <div class="error-message" id="beratError"></div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="catatan"><i class="fas fa-sticky-note"></i> Catatan Tambahan</label>
+              <textarea
+                id="catatan"
+                name="catatan"
+                rows="3"
+                placeholder="Catatan khusus untuk petugas penjemput"
+              ></textarea>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn-primary btn-submit">
+                <i class="fas fa-paper-plane"></i> Ajukan Setor Sampah
+              </button>
+              <button type="reset" class="btn-secondary"><i class="fas fa-redo"></i> Reset Form</button>
+            </div>
+          </form>
+
+          <div class="form-info">
+            <h3><i class="fas fa-info-circle"></i> Informasi Penting</h3>
+            <ul>
+              <li>Data yang Anda berikan akan dijaga kerahasiaannya</li>
+              <li>Tim kami akan menghubungi Anda dalam 1-2 hari kerja</li>
+              <li>Pastikan sampah sudah dipilah sesuai jenisnya</li>
+              <li>Penjemputan gratis untuk setoran minimal 5kg</li>
+              <li>Setoran dapat ditukar dengan uang atau sembako</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a href="index.html" class="logo footer-logo">
+              <i class="fas fa-recycle"></i>
+              <span>Bank Sampah<span class="logo-highlight">Digital</span></span>
+            </a>
+            <p class="footer-description">
+              Platform digital untuk mengelola sampah daur ulang secara modern, efisien, dan menguntungkan.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-title">Tautan Cepat</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="program.html">Program</a></li>
+              <li><a href="tentang.html">Tentang Kami</a></li>
+              <li><a href="#setor-sampah">Setor Sampah</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-title">Kontak Kami</h3>
+            <ul class="footer-contact">
+              <li><i class="fas fa-map-marker-alt"></i> Jl. Lingkungan Bersih No. 123, Kota Hijau</li>
+              <li><i class="fas fa-phone"></i> (021) 555-1234</li>
+              <li><i class="fas fa-envelope"></i> info@banksampahdigital.id</li>
+              <li><i class="fas fa-clock"></i> Senin - Jumat: 08:00 - 16:00</li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-title">Newsletter</h3>
+            <p class="footer-text">Dapatkan informasi terbaru tentang program dan kegiatan Bank Sampah Digital.</p>
+            <!-- <form class="newsletter-form">
+              <input type="email" placeholder="Email Anda" required />
+              <button type="submit" class="btn-subscribe">Berlangganan</button>
+            </form> -->
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2023 Bank Sampah Digital. Semua hak dilindungi. | Dibuat dengan <i class="fas fa-heart"></i> untuk
+            lingkungan yang lebih baik
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal Program Detail -->
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal-container">
+        <div class="modal-header">
+          <h2 class="modal-title" id="modalTitle">Detail Program</h2>
+          <button class="modal-close" id="modalClose">&times;</button>
+        </div>
+        <div class="modal-body" id="modalBody">
+          <!-- Konten modal akan diisi oleh JavaScript -->
+        </div>
+        <div class="modal-footer">
+          <button class="btn-primary" id="modalAjukan"><i class="fas fa-trash-alt"></i> Ajukan Setor Sampah</button>
+          <button class="btn-secondary" id="modalTutup">Tutup</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Success Alert -->
+    <div class="alert-overlay" id="alertOverlay">
+      <div class="alert-box">
+        <div class="alert-icon success">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h3 class="alert-title">Pengajuan Berhasil!</h3>
+        <p class="alert-message" id="alertMessage">
+          Terima kasih telah mengajukan setor sampah. Tim kami akan menghubungi Anda dalam 1-2 hari kerja.
+        </p>
+        <button class="btn-primary" id="alertClose">OK</button>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="js/form-handler.js"></script>
+  </body>
+</html>

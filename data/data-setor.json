@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1687871234567,
+    "nama": "Budi Santoso",
+    "telepon": "081234567890",
+    "email": "budi.santoso@email.com",
+    "alamat": "Jl. Melati No. 123, RT 05/RW 03, Kelurahan Sejahtera, Kecamatan Bahagia, Kota Hijau 12345",
+    "jenisSampah": "plastik",
+    "berat": 8,
+    "catatan": "Sampah sudah dipilah antara plastik keras dan lunak",
+    "tanggal": "2023-06-28T10:30:00.000Z",
+    "status": "diproses"
+  },
+  {
+    "id": 1687952345678,
+    "nama": "Siti Rahayu",
+    "telepon": "082345678901",
+    "email": "siti.rahayu@email.com",
+    "alamat": "Perumahan Hijau Asri Blok B7 No. 15, Kota Hijau",
+    "jenisSampah": "kertas",
+    "berat": 12,
+    "catatan": "Kertas campur koran dan kardus",
+    "tanggal": "2023-06-29T14:45:00.000Z",
+    "status": "menunggu"
+  },
+  {
+    "id": 1688033456789,
+    "nama": "PT. Maju Jaya Abadi",
+    "telepon": "0215551234",
+    "email": "cs@majujaya.co.id",
+    "alamat": "Gedung Graha Inti Lt. 5, Jl. Sudirman Kav. 45, Jakarta Pusat",
+    "jenisSampah": "elektronik",
+    "berat": 25,
+    "catatan": "Sampah elektronik dari renovasi kantor, termasuk monitor dan keyboard lama",
+    "tanggal": "2023-06-30T09:15:00.000Z",
+    "status": "selesai"
+  }
+]
